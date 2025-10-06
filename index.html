@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Estilo de Filme Favorito</title>
+</head>
+<body>
+<h2>Escolha seu estilo de filme favorito</h2>
+<script>
+let opcao = parseInt(prompt(
+"Selecione o número do seu estilo de filme favorito:\n" +
+"1 - Ação\n" +
+"2 - Comédia\n" +
+"3 - Drama\n" +
+"4 - Terror\n" +
+"5 - Ficção Científica\n" +
+"6 - Romance"
+));
+
+let estilo;
+
+switch (opcao) {
+    case 1:
+        estilo = "Ação";
+        break;
+    case 2:
+        estilo = "Comédia";
+        break;
+    case 3:
+        estilo = "Drama";
+        break;
+    case 4:
+        estilo = "Terror";
+        break;
+    case 5:
+        estilo = "Ficção Científica";
+        break;
+    case 6:
+        estilo = "Romance";
+        break;
+    default:
+        estilo = "Opção inválida! Por favor, recarregue a página e tente novamente.";
+        break;
+}
+
+document.write("<h3>Seu estilo de filme favorito é: " + estilo + "</h3>");
+</script>
+</body>
+</html>
